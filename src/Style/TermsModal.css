@@ -1,0 +1,139 @@
+/* Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.modal {
+  background: white;
+  width: 90%;
+  max-width: 406px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+  animation: fadeIn 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-height: 80vh; 
+  padding: 20px;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 16px 20px;
+  border-bottom: 1px solid #ddd;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.close-btn {
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.modal-body {
+  padding: 16px 20px;
+  color: #333;
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+  width: 100%;
+  overflow-y: auto;
+}
+
+.modal-body .user-picture {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 16px;
+  border: 3px solid #0072ff;
+}
+
+
+.modal-footer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 16px 20px;
+  border-top: 1px solid #ddd;
+  gap: 10px;
+}
+
+
+.btn {
+  background-color: #0072ff;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #005fcc;
+}
+
+.btn-alt {
+  background-color: #eee;
+  color: #333;
+}
+
+.btn-alt:hover {
+  background-color: #ccc;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 480px) {
+  .modal {
+    width: 95%;
+    max-height: 70vh; 
+    padding: 15px;
+  }
+
+  .modal-body {
+    font-size: 13px; 
+    padding: 12px 10px;
+  }
+
+  .modal-body .user-picture {
+    width: 90px; 
+    height: 90px;
+  }
+
+  .modal-header {
+    font-size: 16px; 
+    padding: 12px 10px;
+  }
+
+  .modal-footer {
+    padding: 12px 10px;
+    gap: 8px;
+  }
+
+  .btn, .btn-alt {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+}

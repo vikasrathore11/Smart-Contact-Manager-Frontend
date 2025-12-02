@@ -1,0 +1,284 @@
+.contacts-container {
+  background: #f5f7fa;
+  min-height: 100vh;
+  padding: 40px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.contacts-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #0072ff, #00c6ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+}
+
+.table-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.contacts-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.contacts-table thead {
+  background: #f0f4ff;
+  color: #333;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.contacts-table th,
+.contacts-table td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.contacts-table tbody tr:hover {
+  background-color: #f9fbff;
+  transition: all 0.25s ease;
+}
+
+.contacts-table td img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+  vertical-align: middle;
+  object-fit: cover;
+}
+
+.name-cell {
+  display: flex;
+  align-items: center;
+}
+
+.email-text {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.action-btn {
+  color: #0072ff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.action-btn:hover {
+  text-decoration: underline;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1.5px solid rgba(0, 114, 255, 0.2);
+  border-radius: 30px;
+  padding: 8px 16px;
+  max-width: 320px;
+  width: 100%;
+  margin: 20px auto;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.search-bar:focus-within {
+  border-color: #00c6ff;
+  box-shadow: 0 0 10px rgba(0, 198, 255, 0.3);
+  transform: scale(1.03);
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  background: transparent;
+  flex: 1;
+  font-size: 1rem;
+  color: #242222;
+  padding: 6px 10px;
+  font-weight: 500;
+}
+
+.search-bar input::placeholder {
+  color: rgba(26, 25, 25, 0.6);
+  font-style: italic;
+}
+
+.search-bar .icon {
+  color: #0072ff;
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+}
+
+.search-bar:hover .icon {
+  transform: rotate(15deg) scale(1.1);
+}
+
+.export-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.export-button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  width: 100px;
+  background: linear-gradient(180deg, #2d9cdb, #1b75b8);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(27, 117, 184, 0.14);
+  transition: transform 120ms ease, box-shadow 120ms ease;
+  margin-bottom: 20px;
+}
+
+.export-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(27, 117, 184, 0.18);
+}
+
+@media (max-width: 1024px) {
+  .contacts-title {
+    font-size: 1.8rem;
+  }
+
+  .contacts-table td img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .search-bar {
+    max-width: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contacts-container {
+    padding: 20px;
+  }
+
+  .contacts-title {
+    font-size: 1.5rem;
+  }
+
+  .table-wrapper {
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .contacts-table {
+    display: block;
+    border-spacing: 0 15px;
+  }
+
+  .contacts-table thead {
+    display: none;
+  }
+
+  .contacts-table tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .contacts-table tbody tr {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    padding: 14px 16px;
+  }
+
+  .contacts-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  .contacts-table td:last-child {
+    border-bottom: none;
+  }
+
+  .contacts-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #0072ff;
+  }
+
+  .search-bar {
+    max-width: 240px;
+  }
+
+  .export-controls {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .export-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .contacts-container {
+    padding: 12px;
+    margin-top:  -182px;;
+    overflow-x: hidden;
+  }
+
+  .contacts-title {
+    font-size: 1.3rem;
+  }
+
+  .contacts-table td {
+    font-size: 0.85rem;
+  }
+
+  .search-bar {
+    max-width: 200px;
+    padding: 6px 10px;
+  }
+
+  .search-bar .icon {
+    font-size: 1rem;
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+
+
+.page {
+  text-align: center;
+  animation: fadeIn 0.5s ease;
+  margin-top: 200px;
+  background-color: r;
+}

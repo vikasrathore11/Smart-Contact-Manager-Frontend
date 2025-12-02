@@ -1,0 +1,178 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+}
+
+.page-wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.card {
+  width: 520px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(22, 15, 33, 0.06);
+  padding: 26px 36px 36px 36px;
+  position: relative;
+  border: 1px solid rgba(22, 15, 33, 0.04);
+  box-sizing: border-box;
+  margin-bottom: 60px;
+}
+
+.card-top-bar {
+  height: 8px;
+  border-radius: 8px 8px 0 0;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+}
+
+.title {
+  margin: 16px 0 4px 0;
+  font-size: 26px;
+  font-weight: 700;
+  color: #111827;
+  text-align: center;
+}
+
+.subtitle {
+  margin: 0 0 18px 0;
+  color: #9aa0a6;
+  font-size: 14px;
+  text-align: center;
+}
+
+.label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #374151;
+  font-size: 14px;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(17, 24, 39, 0.08);
+  background: #fff;
+  box-sizing: border-box;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.input:focus,
+.textarea:focus {
+  box-shadow: 0 0 0 4px rgba(17, 24, 39, 0.03);
+  border-color: rgba(17, 24, 39, 0.12);
+}
+
+.textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.input-error {
+  border-color: #ef4444;
+}
+
+.error-list {
+  color: #991b1b;
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+
+.error {
+  font-size: 13px;
+}
+
+.button-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.btn {
+  background: #111827;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  box-shadow: 0 6px 10px rgba(17, 24, 39, 0.12);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.95;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .page-wrap {
+    align-items: flex-start; 
+    padding-top: 30px;
+  }
+
+  .card {
+    width: 92%;
+    padding: 22px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-wrap {
+    padding: 20px 10px;
+  }
+
+  .card {
+    width: 100%;
+    padding: 18px;
+    border-radius: 10px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .subtitle {
+    font-size: 12px;
+  }
+
+  .input,
+  .textarea {
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

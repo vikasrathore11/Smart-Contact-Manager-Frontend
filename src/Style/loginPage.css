@@ -1,0 +1,191 @@
+.login-page {
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+.card {
+  background-color: #ffffff;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 400px;
+  max-width: 90%;
+  transition: all 0.3s ease;
+}
+
+.card h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #1e293b;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.2rem;
+}
+
+.field label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.field input {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.field input:focus {
+  border-color: #3b82f6;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.actions button {
+  padding: 10px 20px;
+  background-color: #3b82f6;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.actions button:hover {
+  background-color: #2563eb;
+}
+
+.oauth-section {
+  text-align: center;
+  margin-top: 1.8rem;
+}
+
+.oauth-section .or {
+  margin: 0.8rem 0;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.oauth-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.oauth-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: #f8fafc;
+}
+
+.oauth-btn img {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
+
+.oauth-btn.google:hover {
+  background-color: #fef3c7;
+  border-color: #fbbf24;
+}
+
+.oauth-btn.github:hover {
+  background-color: #e2e8f0;
+  border-color: #64748b;
+}
+
+.card p {
+  font-size: 0.9rem;
+}
+
+body.dark .card {
+  background-color: #2d3748;
+  color: #f7fafc;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+body.dark .field input {
+  background-color: #1a202c;
+  border-color: #4a5568;
+  color: #f7fafc;
+}
+
+body.dark .oauth-btn {
+  background-color: #4a5568;
+  color: #f7fafc;
+}
+
+
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+
+  .card {
+    width: 90%;
+    padding: 2rem;
+  }
+
+  .card h1 {
+    font-size: 1.6rem;
+  }
+
+  .actions button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 1.8rem;
+    border-radius: 12px;
+  }
+
+  .card h1 {
+    font-size: 1.4rem;
+  }
+
+  .field input {
+    font-size: 0.95rem;
+    padding: 8px 10px;
+  }
+
+  .actions button {
+    padding: 8px 14px;
+    font-size: 0.95rem;
+  }
+
+  .oauth-btn {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+
+  .oauth-btn img {
+    width: 18px;
+    height: 18px;
+  }
+}
